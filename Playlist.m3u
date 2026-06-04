@@ -1,0 +1,64 @@
+﻿#EXTM3U url-tvg="https://epg.it999.ru/epg.xml.gz"
+
+# --- 1 мультиплекс (HD где есть) ---
+#EXTINF:-1 tvg-id="perviy.tv" tvg-name="Первый канал HD" tvg-logo="https://i.imgur.com/8R7bKZP.png" tvg-num="1",Первый канал HD
+URL_1_HD
+
+#EXTINF:-1 tvg-id="russia1.tv" tvg-name="Россия 1 HD" tvg-logo="https://i.imgur.com/5VQ7Y2K.png" tvg-num="2",Россия 1 HD
+URL_2_HD
+
+#EXTINF:-1 tvg-id="matchtv.ru" tvg-name="Матч ТВ HD" tvg-logo="https://i.imgur.com/1gQG3mK.png" tvg-num="3",Матч ТВ HD
+URL_3_HD
+
+#EXTINF:-1 tvg-id="ntv.ru" tvg-name="НТВ HD" tvg-logo="https://i.imgur.com/Zz4F3pG.png" tvg-num="4",НТВ HD
+URL_4_HD
+
+#EXTINF:-1 tvg-id="5-tv.ru" tvg-name="Пятый канал HD" tvg-logo="https://i.imgur.com/eX6FQfJ.png" tvg-num="5",Пятый канал HD
+URL_5_HD
+
+#EXTINF:-1 tvg-id="russia-k.tv" tvg-name="Россия К" tvg-logo="https://i.imgur.com/VXlU4Qz.png" tvg-num="6",Россия К
+URL_6
+
+#EXTINF:-1 tvg-id="russia24.tv" tvg-name="Россия 24 HD" tvg-logo="https://i.imgur.com/0q1v5kQ.png" tvg-num="7",Россия 24 HD
+URL_7_HD
+
+#EXTINF:-1 tvg-id="karusel.tv" tvg-name="Карусель" tvg-logo="https://i.imgur.com/6GZy9vB.png" tvg-num="8",Карусель
+URL_8
+
+#EXTINF:-1 tvg-id="otr-online.ru" tvg-name="ОТР HD" tvg-logo="https://i.imgur.com/9H1vJ6S.png" tvg-num="9",ОТР HD
+URL_9_HD
+
+#EXTINF:-1 tvg-id="tvc.ru" tvg-name="ТВ Центр" tvg-logo="https://i.imgur.com/6W2b1rE.png" tvg-num="10",ТВ Центр
+URL_10
+
+
+# --- 2 мультиплекс ---
+#EXTINF:-1 tvg-id="rentv.ru" tvg-name="РЕН ТВ HD" tvg-logo="https://i.imgur.com/W0Y4K8M.png" tvg-num="11",РЕН ТВ HD
+URL_11_HD
+
+#EXTINF:-1 tvg-id="spastv.ru" tvg-name="Спас" tvg-logo="https://i.imgur.com/kZQy2zF.png" tvg-num="12",Спас
+URL_12
+
+#EXTINF:-1 tvg-id="ctc.ru" tvg-name="СТС HD" tvg-logo="https://i.imgur.com/5rFqY3E.png" tvg-num="13",СТС HD
+URL_13_HD
+
+#EXTINF:-1 tvg-id="domashniy.ru" tvg-name="Домашний HD" tvg-logo="https://i.imgur.com/k4t5G7G.png" tvg-num="14",Домашний HD
+URL_14_HD
+
+#EXTINF:-1 tvg-id="tv3.ru" tvg-name="ТВ-3 HD" tvg-logo="https://i.imgur.com/3vH1v0C.png" tvg-num="15",ТВ-3 HD
+URL_15_HD
+
+#EXTINF:-1 tvg-id="friday.ru" tvg-name="Пятница! HD" tvg-logo="https://i.imgur.com/Nd4k2mE.png" tvg-num="16",Пятница! HD
+URL_16_HD
+
+#EXTINF:-1 tvg-id="zvezda.tv" tvg-name="Звезда" tvg-logo="https://i.imgur.com/qM3gY7k.png" tvg-num="17",Звезда
+URL_17
+
+#EXTINF:-1 tvg-id="mirtv.ru" tvg-name="Мир HD" tvg-logo="https://i.imgur.com/2F6YkYp.png" tvg-num="18",Мир HD
+URL_18_HD
+
+#EXTINF:-1 tvg-id="tnt-online.ru" tvg-name="ТНТ HD" tvg-logo="https://i.imgur.com/9tX6l8K.png" tvg-num="19",ТНТ HD
+URL_19_HD
+
+#EXTINF:-1 tvg-id="muz-tv.ru" tvg-name="Муз-ТВ" tvg-logo="https://i.imgur.com/0h5X3fQ.png" tvg-num="20",Муз-ТВ
+URL_20
